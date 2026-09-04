@@ -1,7 +1,4 @@
 # HoloDenoiser
-Deep-learning-based denoising for improved phase precision in electron holography of electromagnetic fields in nanoscale materials
-
-# HoloDenoiser
 
 **Deep-learning-based denoising for improved phase precision in electron holography of electromagnetic fields in nanoscale materials**
 
