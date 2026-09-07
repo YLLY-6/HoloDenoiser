@@ -75,17 +75,6 @@ python Train_model.py \
   --model HoloDenoiser
 ```
 
-### Arguments
-
-| Argument | Description |
-| --- | --- |
-| `--train_data_multi` | Path template for the training set; the `{}` placeholders are filled with the acquisition parameters below |
-| `--val_data_multi` | Path template for the validation set, using the same convention |
-| `--rates` | Sampling rate applied when constructing the training pairs |
-| `--doserates` | Dose rates to include in training; several values may be given to train one model across conditions |
-| `--epoch` | Number of training epochs |
-| `--batch_size` | Mini-batch size |
-| `--model` | Model architecture to instantiate |
 
 ## Model Components
 
